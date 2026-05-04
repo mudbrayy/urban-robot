@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toko Sandal kadji</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .price {
+      color: #e91e63;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    button {
+      background: #25d366;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: #fff;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Toko Sandal Santai</h1>
+  <p>Nyaman • Murah • Keren</p>
+</header>
+
+<section class="container">
+  <div class="card">
+    <img src="https://via.placeholder.com/300x200?text=Sandal+Gunung" alt="Sandal Gunung">
+    <h3>Sandal Gunung</h3>
+    <p class="price">Rp 85.000</p>
+    <button onclick="order('Sandal Gunung')">Beli via WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300x200?text=Sandal+Jepit" alt="Sandal Jepit">
+    <h3>Sandal jepit</h3>
+    <p class="price">Rp 25.000</p>
+    <button onclick="order('Sandal Jepit')">Beli via WhatsApp</button>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/300x200?text=Sandal+Casual" alt="Sandal Casual">
+    <h3>Sandal Casual</h3>
+    <p class="price">Rp 60.000</p>
+    <button onclick="order('Sandal Casual')">Beli via WhatsApp</button>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Toko Sandal style</p>
+</footer>
+
+<script>
+  function order(product) {
+    const phone = '085715840657'; // ganti dengan nomor WhatsApp kamu
+    const message = `Halo, saya ingin membeli ${product}`;
+    const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    window.open(url, '_blank');
+  }
+</script>
+
+</body>
+</html>
